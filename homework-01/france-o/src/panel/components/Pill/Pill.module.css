@@ -1,0 +1,14 @@
+.pill {
+	font-size: 9px;
+	border-radius: 8px;
+	padding: 0 6px;
+	background: rgba(127, 127, 127, 0.2);
+}
+.ok {
+	background: rgba(46, 160, 67, 0.18);
+	color: #2ea043;
+}
+.warn {
+	background: rgba(210, 153, 34, 0.2);
+	color: #d29922;
+}

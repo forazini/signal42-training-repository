@@ -1,0 +1,45 @@
+.row {
+	padding: 8px 12px;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+}
+.ad {
+	cursor: pointer;
+}
+.ad:hover {
+	background: rgba(237, 28, 36, 0.08);
+}
+.closed {
+	opacity: 0.5;
+	cursor: default;
+}
+.closed .url {
+	text-decoration: line-through;
+}
+.closed .badge {
+	background: rgba(128, 128, 128, 0.18);
+	color: inherit;
+}
+.url {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.meta {
+	margin-top: 3px;
+	opacity: 0.7;
+}
+.badge {
+	display: inline-block;
+	padding: 0 6px;
+	margin-right: 4px;
+	border-radius: 8px;
+	background: rgba(237, 28, 36, 0.15);
+	color: #ed1c24;
+	font-size: 10px;
+}
+.warnIcon {
+	color: #d29922;
+	margin-right: 4px;
+	cursor: help;
+}

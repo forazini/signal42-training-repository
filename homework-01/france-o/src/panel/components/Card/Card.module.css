@@ -1,0 +1,30 @@
+.card {
+	min-width: 0;
+	padding: 6px 8px;
+	border: 1px solid rgba(127, 127, 127, 0.18);
+	border-radius: 7px;
+	background: rgba(127, 127, 127, 0.08);
+}
+.wide {
+	grid-column: 1 / -1;
+}
+.cardLabel {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 9px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	opacity: 0.55;
+}
+.cardValue {
+	margin-top: 3px;
+	font-size: 12px;
+	word-break: break-word;
+}
+.cardSub {
+	margin-top: 1px;
+	font-size: 10px;
+	opacity: 0.6;
+}

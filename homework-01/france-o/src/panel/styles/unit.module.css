@@ -1,0 +1,67 @@
+/* The "unit" primitive (a collapsible ad unit / GPT slot), shared by AdUnit and
+   GptSlotView. The won/lost border colour is applied via the global .otHl
+   theming (global.css); here .unit only reserves the transparent border. */
+
+.unit {
+	margin-top: 7px;
+	padding-left: 6px;
+	border-left: 2px solid transparent;
+}
+.frozen {
+	opacity: 0.55;
+}
+.uhead {
+	display: flex;
+	align-items: baseline;
+	gap: 6px;
+	cursor: pointer;
+	user-select: none;
+}
+.tw {
+	width: 9px;
+	font-size: 9px;
+	opacity: 0.6;
+	flex: none;
+}
+.code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+	font-size: 11px;
+	word-break: break-all;
+}
+.floor {
+	opacity: 0.6;
+}
+.winner {
+	margin-left: auto;
+	padding-left: 6px;
+	font-size: 10px;
+	white-space: nowrap;
+	opacity: 0.85;
+	color: #2ea043;
+}
+.slotState {
+	margin-left: auto;
+	padding-left: 6px;
+	font-size: 10px;
+	white-space: nowrap;
+}
+.slotState .hb {
+	opacity: 0.6;
+}
+.go {
+	flex: none;
+	cursor: pointer;
+	border: none;
+	background: rgba(128, 128, 128, 0.18);
+	color: inherit;
+	border-radius: 4px;
+	font-size: 11px;
+	line-height: 1;
+	padding: 2px 5px;
+}
+.go:hover {
+	background: rgba(26, 115, 232, 0.3);
+}
+.ubody {
+	margin-top: 3px;
+}

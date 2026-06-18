@@ -1,0 +1,9 @@
+.subhead {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	margin: 10px 0 4px;
+	font-size: 11px;
+	font-weight: 600;
+	opacity: 0.8;
+}

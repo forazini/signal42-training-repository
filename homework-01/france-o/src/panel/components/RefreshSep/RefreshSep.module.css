@@ -1,0 +1,17 @@
+.refreshSep {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 9px 0 3px;
+	font-size: 10px;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	opacity: 0.6;
+}
+.refreshSep::before,
+.refreshSep::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	background: rgba(128, 128, 128, 0.3);
+}

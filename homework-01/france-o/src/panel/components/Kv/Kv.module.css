@@ -1,0 +1,14 @@
+.kv {
+	display: flex;
+	gap: 6px;
+	padding: 1px 0 1px 10px;
+	font-size: 11px;
+}
+.k {
+	min-width: 88px;
+	opacity: 0.6;
+}
+.v {
+	font-variant-numeric: tabular-nums;
+	word-break: break-all;
+}

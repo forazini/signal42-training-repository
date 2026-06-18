@@ -1,0 +1,28 @@
+/* Document-level base styles plus the OneTag highlight, whose state classes are
+   toggled on an ancestor (Integration) and read by descendant rows rendered by
+   several different components — so they are intentionally global. */
+
+:root {
+	color-scheme: light dark;
+}
+
+body {
+	font: 12px/1.5 -apple-system, system-ui, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+/* `otHl` is set on the Integration section when highlighting is on; `otRow`
+   marks any row that involves OneTag; `otWon`/`otLost` mark a won/lost unit. */
+.otHl .otRow {
+	background: rgba(237, 28, 36, 0.13);
+	border-radius: 4px;
+	box-shadow: inset 2px 0 0 #ed1c24;
+}
+.otHl .otWon {
+	border-left-color: #2ea043;
+}
+.otHl .otLost {
+	border-left-color: #d29922;
+	background: rgba(210, 153, 34, 0.07);
+}

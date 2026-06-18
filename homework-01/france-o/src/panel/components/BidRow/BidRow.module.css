@@ -1,0 +1,36 @@
+.bid {
+	display: flex;
+	gap: 6px;
+	align-items: baseline;
+	padding: 1px 0 1px 10px;
+	font-size: 11px;
+}
+.bidder {
+	min-width: 78px;
+}
+.cpm {
+	font-variant-numeric: tabular-nums;
+	opacity: 0.85;
+}
+.st {
+	font-size: 9px;
+	padding: 0 5px;
+	border-radius: 7px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+.stWon {
+	background: rgba(46, 160, 67, 0.2);
+	color: #2ea043;
+}
+.stBid {
+	background: rgba(128, 128, 128, 0.18);
+}
+.stNoBid {
+	background: rgba(237, 28, 36, 0.12);
+	color: #ed1c24;
+}
+.reason {
+	opacity: 0.55;
+	word-break: break-word;
+}

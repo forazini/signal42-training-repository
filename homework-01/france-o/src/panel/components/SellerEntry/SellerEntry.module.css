@@ -1,0 +1,29 @@
+.seller {
+	padding: 2px 0 2px 10px;
+}
+.sellerHead {
+	display: flex;
+	align-items: baseline;
+	gap: 6px;
+}
+.rel {
+	font-size: 9px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	border-radius: 7px;
+	padding: 0 5px;
+	background: rgba(128, 128, 128, 0.2);
+}
+.direct {
+	background: rgba(46, 160, 67, 0.18);
+	color: #2ea043;
+}
+.sellerName {
+	font-weight: 600;
+}
+.sellerMeta {
+	font-size: 10px;
+	opacity: 0.65;
+	padding-left: 10px;
+	word-break: break-all;
+}

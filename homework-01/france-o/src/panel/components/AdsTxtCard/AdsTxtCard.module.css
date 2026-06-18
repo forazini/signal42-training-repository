@@ -1,0 +1,36 @@
+.card {
+	min-width: 0;
+	padding: 6px 8px;
+	border: 1px solid rgba(127, 127, 127, 0.18);
+	border-radius: 7px;
+	background: rgba(127, 127, 127, 0.08);
+	grid-column: 1 / -1;
+}
+.cardToggle {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+	user-select: none;
+}
+.tw {
+	font-size: 9px;
+	opacity: 0.6;
+}
+.cardToggleLabel {
+	font-size: 9px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	opacity: 0.55;
+}
+.adsLink {
+	margin-left: auto;
+	font-size: 10px;
+	color: #4ea1ff;
+	text-transform: none;
+	letter-spacing: normal;
+}
+.cardBody {
+	margin-top: 6px;
+}

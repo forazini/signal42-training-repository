@@ -1,0 +1,35 @@
+/* Collapsible section header, shared by Integration and Ads. */
+
+.ihead {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+	user-select: none;
+}
+.ihead:hover {
+	opacity: 0.92;
+}
+.tw {
+	width: 9px;
+	font-size: 9px;
+	opacity: 0.6;
+}
+.ilabel {
+	font-size: 10px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	opacity: 0.55;
+}
+.isum {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	margin-left: auto;
+	font-size: 11px;
+	opacity: 0.85;
+}
+.ibody {
+	margin-top: 7px;
+}

@@ -55,28 +55,28 @@ active once one is found.
    - on `local.onetag.net` it shows a local-development note (no integration);
    - otherwise it detects the integration method — **Prebid**, **GPT**, or
      **GPT + Prebid** — and shows page-level debug info for each:
-     - **Prebid**, split into **Auctions** (stats — auction count, wins,
-       timeouts, rejections, floors — plus the auctions captured across page
-       auto-refreshes) and **AdUnits** (the current per-ad-unit bid breakdown:
-       bidder, CPM, floor, win/loss status and reason). Each ad unit is a
-       collapsible block (expanded by default only when OneTag won it); the
-       winner has a ↗ button that reveals and scrolls to its slot element.
+     - **Prebid**, split into **Auctions** — stats (auction count, wins,
+       timeouts, rejections, floors) plus **every auction that ran** (from the
+       Prebid event log) as a **collapsible card** (so you see at a glance how
+       many ran); expand one to see the ad units involved in it. Auctions from
+       previous page loads are kept too (separated by a "↻ page refreshed"
+       marker). The **AdUnits** sub-section shows the current per-ad-unit state.
+       Each ad unit is itself collapsible (expanded by default only when OneTag
+       won it); the winner has a ↗ button that reveals its slot element.
      - **GPT**, split into **Renders** (stats + slot renders captured across
        auto-refreshes) and **Slots** (current slots): ad unit path, element,
        sizes, the Prebid winner handed to GAM (`hb_bidder`/`hb_pb`), render
        result (rendered/empty), and GAM line item / creative / advertiser ids.
        Slots served by OneTag are emphasised and expanded.
-   - When a page **auto-refreshes itself** to reload ads, those sections aren't
-     reset: the previous load's auctions/renders are kept (greyed) above a
-     "↻ page refreshed" marker, with a `↻N` count and a live **auto-refresh rate** in
-     the Overview (`N× · every ~30s · last 12s ago`). Only *automatic* refreshes
-     count — a manual reload (F5/Ctrl-R) or a navigation to another page resets
-     it. A reload (meta refresh, `location.href`/`replace`, or
-     `location.reload()`) counts as automatic; F5 / Ctrl-R are excluded because
-     the page-side heuristic sees their key press just before the reload. The
-     browser's reload button can't be observed as a page event and is
-     indistinguishable from `location.reload()`, so it's counted too (an
-     accepted false positive).
+   - When the page **reloads** (to refresh ads), those sections aren't reset:
+     the previous load's auctions/renders are kept (greyed) above a "↻ page
+     refreshed" marker, with a `↻N` count and a live **refresh rate** in the
+     Overview (`N× · every ~30s · last 12s ago`). Every same-page reload is
+     captured — automatic (meta refresh, `location.href`/`replace`,
+     `location.reload()`) and manual (F5 / Ctrl-R / the reload button).
+     Navigating to a different page (or an SPA route change), or a **hard
+     refresh** (Shift held while reloading — e.g. Shift+F5 / Shift+click reload),
+     resets it as a clean slate.
 5. The **OneTag ads** section (collapsible, with a count badge; expanded only
    when at least one ad is detected) lists the detected ads. Click any row to
    reveal that ad's `<iframe>` element in the **Elements** panel. A ⚠ next to an
